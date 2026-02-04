@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-nunito: "Nunito Sans", sans-serif;
+  --color-dark-blue: hsl(209, 23%, 22%);      /* Element BG (Dark) */
+  --color-very-dark-blue: hsl(207, 26%, 17%); /* Main BG (Dark) */
+  --color-very-dark-text: hsl(200, 15%, 8%);  /* Text (Light) */
+  --color-dark-gray: hsl(0, 0%, 52%);         /* Input Text */
+  --color-very-light-gray: hsl(0, 0%, 98%);   /* Main BG (Light) */
+  --color-white: hsl(0, 0%, 100%);            /* Element BG (Light) & Text (Dark) */
+}
+
+/* --- 1. HEADER --- */
+.header-container {
+  @apply bg-white dark:bg-dark-blue shadow-md mb-8;
+}
+.header-content {
+  @apply flex justify-between items-center h-20 px-4 md:px-16 max-w-[1440px] mx-auto;
+}
+.header-title {
+  @apply font-extrabold text-lg md:text-2xl text-very-dark-text dark:text-white;
+}
+.theme-toggle {
+  @apply flex items-center gap-2 font-semibold text-very-dark-text dark:text-white;
+}
+
+/* --- 2. CONTROLS (Search & Filter) --- */
+.controls-container {
+  @apply flex flex-col gap-10 md:flex-row md:justify-between mb-12 px-4 md:px-16 max-w-[1440px] mx-auto;
+}
+.search-wrapper {
+  @apply relative w-full md:w-[480px] text-gray-400;
+}
+.search-icon {
+  @apply absolute left-8 top-1/2 -translate-y-1/2;
+}
+.search-input {
+  @apply w-full pl-20 p-4 rounded-md shadow-md outline-none;
+  @apply bg-white text-very-dark-text placeholder-gray-400;
+  @apply dark:bg-dark-blue dark:text-white;
+}
+.filter-wrapper {
+  @apply relative w-52;
+}
+.filter-btn {
+  @apply flex items-center justify-between w-full p-4 rounded-md shadow-md font-semibold;
+  @apply bg-white text-very-dark-text dark:bg-dark-blue dark:text-white;
+}
+.filter-dropdown {
+  @apply absolute top-full left-0 w-full mt-1 rounded-md shadow-md py-2 z-10;
+  @apply bg-white text-very-dark-text dark:bg-dark-blue dark:text-white;
+}
+.filter-dropdown li {
+  @apply p-2 pl-6 cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700;
+}
+
+/* --- 3. COUNTRY GRID --- */
+.country-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-16 px-10 md:px-16 pb-10 max-w-[1440px] mx-auto;
+}
+.country-card {
+  @apply bg-white dark:bg-dark-blue rounded-md shadow-md overflow-hidden cursor-pointer hover:scale-105 transition-transform;
+}
+.card-flag {
+  @apply w-full h-40 object-cover;
+}
+.card-body {
+  @apply p-6 pb-10 text-very-dark-text dark:text-white;
+}
+.card-title {
+  @apply font-extrabold text-lg mb-4;
+}
+.card-info li {
+  @apply text-sm mb-1;
+}
+
+/* --- 4. DETAIL PAGE --- */
+.detail-page {
+  @apply px-8 md:px-20 py-10 text-very-dark-text dark:text-white max-w-[1440px] mx-auto;
+}
+.back-btn {
+  @apply flex items-center gap-2 px-8 py-2 mb-16 shadow-[0_0_7px_rgba(0,0,0,0.2)] rounded-sm font-light;
+  @apply bg-white dark:bg-dark-blue;
+}
+.detail-grid {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-20 items-center;
+}
+.detail-title {
+  @apply text-3xl font-extrabold mb-8;
+}
+.detail-info-columns {
+  @apply flex flex-col md:flex-row gap-10 md:gap-32 mb-10;
+}
+.tags {
+  @apply flex flex-wrap gap-3 mt-4;
+}
+.tag {
+  @apply px-6 py-1 shadow-md rounded-sm text-sm font-light bg-white dark:bg-dark-blue;
+}
