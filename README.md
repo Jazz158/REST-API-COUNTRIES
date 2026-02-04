@@ -32,9 +32,4 @@ This project is a solution to the [FrontendMentors REST Countries API Challenge]
 
 ---
 
-## 🚀 Getting Started
 
-### Clone the repository
-```bash
-git clone https://github.com/YOUR_USERNAME/REST-API-COUNTRIES.git
-cd REST-API-COUNTRIES
